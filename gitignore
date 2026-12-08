@@ -1,0 +1,86 @@
+# ===== Visual Studio / .NET =====
+
+# Каталоги сборки
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+x64/
+x86/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Локальные настройки Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Индексы и кэш (в т.ч. GitHub Copilot)
+*.vsidx
+*.db
+*.sqlite
+.futdcache*
+.dtbcache*
+CopilotIndices/
+FileContentIndex/
+
+# Результаты тестов и покрытия
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Публикация
+publish/
+PublishScripts/
+*.pubxml
+*.publishproj
+
+# Инструменты и расширения
+.idea/
+.vscode/
+*.DotSettings.user
+_ReSharper*/
+_NCrunch_*
+.fake/
+.ionide/
+
+# ===== Документы и редакторы =====
+
+# Временные файлы Microsoft Office (открытый docx/xlsx/pptx)
+~$*
+*.tmp
+*.bak
+
+# Резервные копии draw.io
+*.drawio.bkp
+*.dtmp
+.$*.bkp
+.$*.dtmp
+
+# ===== Операционные системы =====
+desktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== Архивы =====
+*.zip
+*.rar
+*.7z
